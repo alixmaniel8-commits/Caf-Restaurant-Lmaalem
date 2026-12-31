@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Café Restaurant Lmaalem — Moroccan Tradition, Live Music &amp; Gnawa in Errachidia</title>
+<meta name="description" content="Café Restaurant Lmaalem Errachidia. Moroccan café and restaurant with live music, pianist and Gnawa show. Bastila, Tanjia, Tacos Lmaalem, petit déjeuner and delivery available.">
+<meta property="og:title" content="Café Restaurant Lmaalem — Errachidia">
+<meta property="og:description" content="Moroccan tradition, live music and Gnawa evenings in Errachidia.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/hero-interior.jpg">
+<meta name="theme-color" content="#24160f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* Warm brown palette */
+    --brown: #24160f;
+    --brown-deep: #160d08;
+    --brown-surface: #332116;
+    --accent: #d2965c;
+    --accent-bright: #edb884;
+    --accent-dim: rgba(210, 150, 92, 0.26);
+    --cream: #f8efe4;
+    --muted: #cbb6a0;
+    --border: rgba(210, 150, 92, 0.24);
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'Outfit', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --space-4: 1rem; --space-6: 1.5rem; --space-8: 2rem;
+    --space-12: 3rem; --space-16: 4rem; --space-20: 5rem; --space-24: 6rem;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-family: var(--font-body); font-size: 16px; line-height: 1.65; color: var(--cream); background: var(--brown); -webkit-font-smoothing: antialiased; }
+  body { min-height: 100vh; background: var(--brown); }
+  h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height: 1.15; color: var(--cream); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { color: var(--accent-bright); }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 3px; }
+  img { display: block; max-width: 100%; }
+
+  .skip-link { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  .skip-link:focus { position: fixed; left: var(--space-4); top: var(--space-4); width: auto; height: auto; padding: var(--space-4); margin: 0; overflow: visible; clip: auto; background: var(--accent); color: var(--brown-deep); z-index: 1000; }
+  .container { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 var(--space-6); }
+  .kicker { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); display: block; }
+  .section-head { text-align: center; max-width: 720px; margin: 0 auto var(--space-12); }
+  .section-head h2 { font-size: clamp(2rem, 4vw, 3.25rem); margin: var(--space-4) 0; }
+  .section-head p { color: var(--muted); font-size: 1.05rem; }
+  .divider { width: 64px; height: 1px; background: var(--accent); margin: var(--space-6) auto 0; opacity: 0.7; }
+
+  /* Header */
+  header { position: sticky; top: 0; z-index: 60; background: rgba(36, 22, 15, 0.92); border-bottom: 1px solid var(--border); backdrop-filter: blur(12px); }
+  .nav-bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); min-height: 76px; }
+  .brand { display: flex; flex-direction: column; color: var(--cream); line-height: 1.1; }
+  .brand strong { font-family: var(--font-display); font-size: 1.45rem; letter-spacing: 0.06em; }
+  .brand span { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.24em; color: var(--accent); margin-top: 4px; }
+  .brand:hover strong { color: var(--accent-bright); }
+  .nav-right { display: flex; align-items: center; gap: var(--space-6); }
+  .nav-links { display: flex; gap: var(--space-6); align-items: center; list-style: none; }
+  .nav-links a { color: var(--cream); font-size: 0.88rem; letter-spacing: 0.06em; text-transform: uppercase; transition: color 150ms ease; }
+  .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--accent); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.8rem 1.35rem; font-family: var(--font-body); font-size: 1.05rem; font-weight: 600; line-height: 1.2; letter-spacing: 0.02em; border: 1px solid var(--accent); border-radius: 2px; cursor: pointer; transition: background 180ms ease, color 180ms ease, transform 180ms ease; }
+  .btn-gold { background: var(--accent); color: var(--brown-deep); font-weight: 600; }
+  .btn-gold:hover { background: var(--accent-bright); color: var(--brown-deep); transform: translateY(-2px); }
+  .btn-outline { background: transparent; color: var(--accent); }
+  .btn-outline:hover { background: var(--accent); color: var(--brown-deep); }
+  .nav-toggle { display: none; background: none; border: 1px solid var(--border); color: var(--accent); padding: 0.5rem; cursor: pointer; }
+  .nav-toggle svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+  /* Language switcher */
+  .lang-switch { position: relative; }
+  .lang-btn { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 0.85rem; background: rgba(210, 150, 92, 0.08); border: 1px solid var(--border); border-radius: 2px; color: var(--accent); cursor: pointer; font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; letter-spacing: 0.04em; }
+  .lang-btn:hover { border-color: var(--accent); background: rgba(210, 150, 92, 0.16); }
+  .lang-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+  .lang-menu { position: absolute; top: calc(100% + 8px); right: 0; min-width: 150px; list-style: none; background: var(--brown-surface); border: 1px solid var(--border); box-shadow: 0 12px 28px rgba(0,0,0,0.45); padding: 0.35rem; display: none; z-index: 80; }
+  .lang-menu.open { display: block; }
+  .lang-menu button { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 0.55rem 0.75rem; background: none; border: none; color: var(--cream); font-family: var(--font-body); font-size: 0.9rem; text-align: start; cursor: pointer; }
+  .lang-menu button:hover, .lang-menu button[aria-selected="true"] { background: rgba(210, 150, 92, 0.18); color: var(--accent-bright); }
+  .lang-menu button span { font-family: var(--font-mono); font-size: 0.65rem; color: var(--accent); }
+  [dir="rtl"] .lang-menu { right: auto; left: 0; }
+  [dir="rtl"] .story-copy .quote { border-left: none; border-right: 2px solid var(--accent); padding-left: 0; padding-right: var(--space-6); }
+
+  /* Hero */
+  .hero { position: relative; min-height: 88vh; display: flex; flex-direction: column; justify-content: center; padding: var(--space-24) 0 0; background: var(--brown-deep) url('images/hero-interior.jpg') center / cover no-repeat; }
+  .hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(22,13,8,0.92) 0%, rgba(22,13,8,0.78) 48%, rgba(22,13,8,0.45) 100%), linear-gradient(0deg, var(--brown) 0%, transparent 35%); }
+  .hero .container { position: relative; z-index: 2; }
+  .hero-inner { padding: var(--space-16) 0 var(--space-20); max-width: 760px; }
+  .hero h1 { font-size: clamp(3rem, 7vw, 5.75rem); margin: var(--space-4) 0 var(--space-6); letter-spacing: -0.015em; }
+  .hero h1 em { font-style: italic; color: var(--accent-bright); font-weight: 400; }
+  .hero .tagline { font-family: var(--font-mono); font-size: 0.95rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: var(--space-6); }
+  .hero p.lead { font-size: clamp(1rem, 1.6vw, 1.25rem); color: #eadccb; max-width: 58ch; margin-bottom: var(--space-8); font-weight: 300; }
+  .hero-actions { display: flex; gap: var(--space-4); flex-wrap: wrap; }
+  .hero-tiles { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border-top: 1px solid var(--border); }
+  .tile { position: relative; min-height: 230px; background: var(--brown-deep); overflow: hidden; display: flex; align-items: flex-end; }
+  .tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.42; transition: transform 500ms ease, opacity 300ms ease; }
+  .tile:hover img { transform: scale(1.06); opacity: 0.6; }
+  .tile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(22,13,8,0.96) 10%, rgba(22,13,8,0.2) 100%); }
+  .tile-body { position: relative; z-index: 2; padding: var(--space-6); }
+  .tile-body span { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+  .tile-body h3 { font-size: 1.15rem; margin: 0.4rem 0; }
+  .tile-body p { font-size: 0.85rem; color: var(--muted); }
+
+  /* Sections */
+  .band { padding: var(--space-20) 0; border-bottom: 1px solid var(--border); }
+  .band-surface { background: var(--brown-surface); }
+
+  /* Story */
+  .story-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: var(--space-16); align-items: center; }
+  .story-photo { position: relative; aspect-ratio: 4 / 5; overflow: hidden; border: 1px solid var(--border); }
+  .story-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .story-photo::after { content: ''; position: absolute; inset: 12px; border: 1px solid rgba(210,150,92,0.35); pointer-events: none; }
+  .story-copy h2 { font-size: clamp(2rem, 4vw, 3.25rem); margin: var(--space-4) 0 var(--space-6); }
+  .story-copy p { color: var(--muted); margin-bottom: var(--space-4); max-width: 58ch; }
+  .story-copy .quote { font-family: var(--font-display); font-style: italic; font-size: 1.4rem; color: var(--accent-bright); border-left: 2px solid var(--accent); padding-left: var(--space-6); margin: var(--space-8) 0; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); margin-top: var(--space-8); }
+  .stat { border: 1px solid var(--border); padding: var(--space-4); background: rgba(210,150,92,0.05); }
+  .stat strong { display: block; font-family: var(--font-display); font-size: 1.55rem; color: var(--accent-bright); }
+  .stat span { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+
+  /* Pillars & Cards */
+  .grid { display: grid; gap: var(--space-6); }
+  .grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+  .grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-cols-4 { grid-template-columns: repeat(4, 1fr); }
+  .card { background: var(--brown-surface); border: 1px solid var(--border); overflow: hidden; transition: transform 220ms ease, border-color 220ms ease; }
+  .card:hover { transform: translateY(-4px); border-color: rgba(210,150,92,0.45); }
+  .img-wrap { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #4a3122; }
+  .img-wrap.square { aspect-ratio: 1 / 1; }
+  .img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+  .card-body { padding: var(--space-6); }
+  .card-body .kicker { margin-bottom: 0.6rem; }
+  .card-body h3 { font-size: 1.45rem; margin-bottom: 0.6rem; }
+  .card-body p { color: var(--muted); font-size: 0.95rem; }
+
+  /* Signatures */
+  .dish-card h3 { font-size: 1.2rem; margin-bottom: 0.35rem; }
+  .dish-card p { color: var(--muted); font-size: 0.9rem; }
+
+  /* Gallery */
+  .gallery-item { position: relative; overflow: hidden; border: 1px solid var(--border); }
+  .gallery-item img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; transition: transform 400ms ease; }
+  .gallery-item:hover img { transform: scale(1.05); }
+  .gallery-item figcaption { padding: 0.75rem var(--space-4); font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); background: var(--brown-surface); }
+
+  /* Booking */
+  .booking-panel { border: 1px solid rgba(210,150,92,0.45); background: var(--brown-surface); padding: clamp(1.5rem, 4vw, 3.5rem); display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-12); }
+  .booking-info h2 { font-size: clamp(1.9rem, 3.5vw, 2.8rem); margin: var(--space-4) 0 var(--space-6); }
+  .booking-info p { color: var(--muted); margin-bottom: var(--space-6); }
+  .info-rows { display: grid; gap: var(--space-4); margin-bottom: var(--space-8); }
+  .info-row { border-top: 1px solid var(--border); padding-top: var(--space-4); display: flex; flex-direction: column; gap: 0.2rem; }
+  .info-row strong { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+  .info-row span { color: var(--cream); font-size: 0.98rem; }
+  .res-form { display: grid; gap: var(--space-4); }
+  .res-field { display: flex; flex-direction: column; gap: 0.4rem; }
+  .res-field label { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+  .res-field input, .res-field select { padding: 0.75rem 0.9rem; background: var(--brown-deep); border: 1px solid var(--border); color: var(--cream); font-family: var(--font-body); font-size: 0.95rem; border-radius: 2px; }
+  .res-field input::placeholder { color: #9d8570; }
+  .field-wrap { position: relative; width: 100%; }
+  .field-wrap input { width: 100%; }
+  .res-field input[type="date"], .res-field input[type="time"] { color-scheme: dark; padding-inline-end: 2.75rem; }
+  .res-field input::-webkit-calendar-picker-indicator { position: absolute; inset-block: 0; inset-inline-end: 0; width: 44px; height: 100%; opacity: 0; cursor: pointer; }
+  .field-icon { position: absolute; inset-block: 0; inset-inline-end: 0.9rem; margin: auto; width: 20px; height: 20px; color: var(--accent); fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+  .form-status { font-size: 0.85rem; color: var(--accent-bright); min-height: 1.2rem; }
+
+  /* Location / Map */
+  .booking-panel .map-panel { grid-column: 1 / -1; border: 1px solid var(--border); background: var(--brown-deep); display: grid; grid-template-columns: 1fr 1.4fr; overflow: hidden; }
+  .map-info { padding: var(--space-8); display: flex; flex-direction: column; justify-content: center; gap: var(--space-4); }
+  .map-info h4 { font-family: var(--font-display); font-size: 1.6rem; }
+  .map-info p { color: var(--muted); font-size: 0.95rem; }
+  .map-frame { width: 100%; min-height: 340px; border: 0; display: block; background: var(--brown-deep); }
+
+  /* Footer */
+  footer { background: var(--brown-deep); border-top: 1px solid var(--border); padding: var(--space-16) 0 var(--space-8); }
+  .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: var(--space-12); }
+  .footer-brand { font-family: var(--font-display); font-size: 1.8rem; letter-spacing: 0.06em; color: var(--cream); }
+  .footer-text { color: var(--muted); max-width: 42ch; margin: var(--space-4) 0; font-size: 0.95rem; }
+  .footer-col h4 { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: var(--space-4); }
+  .footer-col ul { list-style: none; display: grid; gap: 0.6rem; }
+  .footer-col a { color: var(--muted); font-size: 0.92rem; }
+  .footer-col a:hover { color: var(--accent); }
+  .footer-bottom { border-top: 1px solid var(--border); margin-top: var(--space-12); padding-top: var(--space-6); display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--space-4); font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.12em; color: var(--muted); text-transform: uppercase; }
+
+  @media (max-width: 1100px) {
+    .nav-toggle { display: block; }
+    .nav-right { gap: var(--space-4); }
+    .nav-links { position: fixed; inset: 76px 0 auto 0; background: var(--brown); border-bottom: 1px solid var(--border); flex-direction: column; align-items: stretch; gap: 0; padding: var(--space-4); transform: translateY(-120%); transition: transform 220ms ease; box-shadow: 0 12px 28px rgba(0,0,0,0.4); }
+    .nav-links.open { transform: translateY(0); }
+    .nav-links li, .nav-links .btn { width: 100%; text-align: center; display: block; padding: 0.85rem 0; }
+  }
+  @media (max-width: 1023px) {
+    .hero-tiles { grid-template-columns: repeat(2, 1fr); }
+    .grid-cols-4 { grid-template-columns: repeat(2, 1fr); }
+    .story-grid, .booking-panel, .map-panel { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 767px) {
+    .container { padding: 0 var(--space-4); }
+    .nav-right { gap: var(--space-3); }
+    .hero-inner { padding: var(--space-12) 0 var(--space-16); }
+    .hero-tiles, .grid-cols-2, .grid-cols-3, .grid-cols-4, .stats, .footer-grid { grid-template-columns: 1fr; }
+    .band { padding: var(--space-16) 0; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+
+  /* Menu showcase — one photo per food category, info beside it */
+  .menu-showcase { display: grid; gap: clamp(2.5rem, 5vw, 4rem); }
+  .menu-block { display: grid; grid-template-columns: minmax(200px, 0.62fr) minmax(0, 1.45fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; padding-bottom: clamp(2rem, 4vw, 3.25rem); border-bottom: 1px solid var(--border); }
+  .menu-block:last-child { padding-bottom: 0; border-bottom: 0; }
+  .menu-block--reverse .menu-block__media { order: 2; }
+  .menu-block--reverse .menu-block__content { order: 1; }
+  .menu-block__media .media-frame { position: relative; aspect-ratio: 4 / 4.4; max-width: 320px; overflow: hidden; border: 1px solid var(--border); background: var(--brown-deep); }
+  .menu-block__media .media-frame::after { content: ''; position: absolute; inset: 10px; border: 1px solid rgba(210,150,92,0.28); pointer-events: none; }
+  .menu-block__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 500ms ease; }
+  .menu-block__media:hover img { transform: scale(1.05); }
+  .menu-block__eyebrow { display: block; font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.65rem; }
+  .menu-block__eyebrow::before { content: '— '; color: var(--accent-bright); }
+  .menu-group__head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem 1.25rem; padding-bottom: 1rem; margin-bottom: 0.25rem; border-bottom: 1px solid rgba(210,150,92,0.38); }
+  .menu-group__head h4 { font-family: var(--font-display); font-size: clamp(1.9rem, 3.2vw, 2.8rem); font-weight: 500; color: var(--accent-bright); line-height: 1.1; }
+  .menu-group__head span { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+  .menu-block__blurb { color: var(--muted); font-size: 0.95rem; margin: var(--space-4) 0 var(--space-2); max-width: 58ch; }
+  .menu-list__items { list-style: none; }
+  .menu-row { display: grid; grid-template-columns: minmax(0, auto) 1fr auto; align-items: baseline; column-gap: 0.75rem; padding-block: 0.85rem; border-bottom: 1px solid var(--border); transition: padding-inline-start 250ms ease, border-color 250ms ease; }
+  .menu-row:hover { padding-inline-start: 0.4rem; border-color: rgba(210,150,92,0.5); }
+  .menu-row__name { font-family: var(--font-display); font-size: clamp(1.08rem, 1.8vw, 1.4rem); line-height: 1.25; color: var(--cream); }
+  .menu-row__dots { border-bottom: 1px dotted rgba(203,182,160,0.45); transform: translateY(-0.25rem); min-width: 1.25rem; }
+  .menu-row__price { font-family: var(--font-mono); font-size: clamp(0.9rem, 1.4vw, 1.05rem); font-weight: 600; letter-spacing: 0.03em; color: var(--accent-bright); white-space: nowrap; }
+  .menu-row__desc { grid-column: 1 / -1; font-size: 0.84rem; color: var(--muted); margin-top: 0.3rem; line-height: 1.6; max-width: 56ch; }
+  @media (max-width: 980px) {
+    .menu-block, .menu-block--reverse { grid-template-columns: 1fr; gap: 1.5rem; }
+    .menu-block--reverse .menu-block__media, .menu-block--reverse .menu-block__content { order: initial; }
+    .menu-block__media .media-frame { aspect-ratio: 16 / 11; max-width: none; width: 100%; }
+  }
+  @media (max-width: 640px) {
+    .menu-row { grid-template-columns: 1fr; row-gap: 0.2rem; }
+    .menu-row__dots { display: none; }
+  }
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Café Restaurant Lmaalem",
+  "servesCuisine": ["Moroccan", "Café"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Errachidia",
+    "addressCountry": "MA"
+  },
+  "sameAs": "https://www.instagram.com/caferestaurant_lmaalem/"
+}
+</script>
+</head>
+<body>
+<a href="#main" class="skip-link" data-i18n="skip">Skip to main content</a>
+
+<header>
+  <nav class="nav-bar container" aria-label="Main navigation" data-i18n-aria="navAria">
+    <a href="#home" class="brand"><strong>LMAALEM</strong></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open navigation menu" data-i18n-aria="menuOpen">
+      <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <div class="nav-right">
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#home" data-i18n="navHome">Home</a></li>
+        <li><a href="menu.html" data-i18n="navMenu">Menu</a></li>
+        <li><a href="#story" data-i18n="navStory">Our Story</a></li>
+        <li><a href="#gallery" data-i18n="navGal">Gallery</a></li>
+        <li><a href="#experience" data-i18n="navExp">Music &amp; Gnawa</a></li>
+        <li><a href="#reserve" data-i18n="navContact">Contact</a></li>
+      </ul>
+      <div class="lang-switch">
+        <button class="lang-btn" id="langToggle" aria-haspopup="true" aria-expanded="false" aria-label="Change language" data-i18n-aria="langAria" title="Language / Langue / اللغة">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          <span id="langLabel">EN</span>
+        </button>
+        <ul class="lang-menu" id="langMenu" role="menu" aria-label="Select language" data-i18n-aria="langSelect">
+          <li role="none"><button type="button" data-lang="en" aria-selected="true">English <span>EN</span></button></li>
+          <li role="none"><button type="button" data-lang="fr" aria-selected="false">Français <span>FR</span></button></li>
+          <li role="none"><button type="button" data-lang="ar" aria-selected="false">العربية <span>AR</span></button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<section id="home" class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <h1><span data-i18n="heroTitle1">Café Restaurant</span> <em data-i18n="heroTitle2">Lmaalem</em></h1>
+        <p class="lead" data-i18n="heroLead">A warm Moroccan table in the heart of Errachidia — traditional flavours, live music, piano and Gnawa evenings, and the simple pleasure of good company.</p>
+        <div class="hero-actions">
+          <a href="#reserve" class="btn btn-gold" data-i18n="navBook">Book a Table</a>
+          <a href="#menu" class="btn btn-outline" data-i18n="heroExplore">Explore Menu</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-tiles">
+      <div class="tile">
+        <img src="images/gemini/Gemini_Generated_Image_64ebf698616bcaa1.jpeg" alt="Live Gnawa evening at Café Restaurant Lmaalem" loading="lazy">
+        <div class="tile-body"><span data-i18n="tile1Kicker">Live Music</span><p data-i18n="tile1Desc">Every Sunday · 16:00 – 19:00</p></div>
+      </div>
+      <div class="tile">
+        <img src="images/gemini/Gemini_Generated_Image_e9ae6a7619d91da7.jpeg" alt="Bastila poulet served at Lmaalem" loading="lazy">
+        <div class="tile-body"><span data-i18n="tile2Kicker">Moroccan Table</span><p data-i18n="tile2Desc">Bastila poulet &amp; Moroccan classics</p></div>
+      </div>
+      <div class="tile">
+        <img src="images/gemini/Gemini_Generated_Image_7869cbe1c4b48c69.jpeg" alt="Moroccan tapestry, sofa and carpets inside Lmaalem" loading="lazy">
+        <div class="tile-body"><span data-i18n="tile3Kicker">Ambiance</span><p data-i18n="tile3Desc">Lanterns, rugs &amp; relaxed seating</p></div>
+      </div>
+      <div class="tile">
+        <img src="images/gemini/Gemini_Generated_Image_a4276cdd656d4f0b.jpeg" alt="Petit déjeuner at Café Restaurant Lmaalem" loading="lazy">
+        <div class="tile-body"><span data-i18n="tile4Kicker">Mornings</span><p data-i18n="tile4Desc">A fresh Moroccan morning</p></div>
+      </div>
+    </div>
+  </section>
+
+
+<section id="story" class="band">
+    <div class="container story-grid">
+      <div class="story-photo">
+        <img src="images/gemini/Gemini_Generated_Image_8a05ca92014571b3.jpeg" alt="Interior lounge of Café Restaurant Lmaalem Errachidia" loading="lazy">
+      </div>
+      <div class="story-copy">
+        <h2 data-i18n="storyTitle">Moroccan Tradition Starts Here</h2>
+        <p data-i18n="storyP1">Café Restaurant Lmaalem brings together the flavors of the Moroccan kitchen, the warmth of a neighbourhood café, and the rhythm of live music. Settle in for a meal with family, a coffee with friends, or an evening of Gnawa and piano.</p>
+        <p data-i18n="storyP2">From our signature Tacos Lmaalem and Bastila poulet to slow-cooked Tanjia, petits déjeuners and fresh Jus Lmaalem, everything is prepared to be shared and enjoyed at an unhurried pace.</p>
+        <div class="stats">
+          <div class="stat"><strong data-i18n="stat1Val">Gnawa</strong><span data-i18n="stat1Lab">Sunday Live Show</span></div>
+          <div class="stat"><strong data-i18n="stat2Val">Live</strong><span data-i18n="stat2Lab">Gnawa &amp; Piano</span></div>
+          <div class="stat"><strong data-i18n="stat3Val">Delivery</strong><span data-i18n="stat3Lab">Available</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<section id="menu" class="band">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker" data-i18n="menuKicker">Culinary Menu</span>
+        <h2 data-i18n="menuTitle">The Lmaalem Menu</h2>
+        <p data-i18n="menuLead">Moroccan specialities, grillades, tacos, pasta, fresh juices and café favourites — prepared fresh and served with Lmaalem hospitality.</p>
+        <div class="divider"></div>
+      </div>
+      <div class="menu-showcase" id="menuShowcase"></div>
+    </div>
+  </section>
+
+
+<section id="gallery" class="band band-surface">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">@caferestaurant_lmaalem</span>
+        <h2 data-i18n="galTitle">Moments from Our Table</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="grid grid-cols-3">
+        <figure class="gallery-item"><img src="images/gemini/Gemini_Generated_Image_46aab8956bacf694.jpeg" alt="Live Gnawa ambience at Lmaalem" loading="lazy"><figcaption data-i18n="g1">Gnawa Evenings</figcaption></figure>
+        <figure class="gallery-item"><img src="images/gemini/Gemini_Generated_Image_64ebf698616bcaa1.jpeg" alt="Live musicians at Lmaalem" loading="lazy"><figcaption data-i18n="g2">Live Music</figcaption></figure>
+        <figure class="gallery-item"><img src="images/gemini/Gemini_Generated_Image_2ac15da1028f94dc.jpeg" alt="Piano and traditional percussion at Lmaalem" loading="lazy"><figcaption data-i18n="g3">Piano &amp; Rhythm</figcaption></figure>
+        <figure class="gallery-item"><img src="images/gemini/Gemini_Generated_Image_7f226fb64d286a31.jpeg" alt="Dining table and armchair at Lmaalem" loading="lazy"><figcaption data-i18n="g4">The Dining Room</figcaption></figure>
+        <figure class="gallery-item"><img src="images/gemini/Gemini_Generated_Image_fd501b8220857c5b.jpeg" alt="Tanjia Lmaalem" loading="lazy"><figcaption data-i18n="g5">Tanjia</figcaption></figure>
+        <figure class="gallery-item"><img src="images/gemini/Gemini_Generated_Image_ff359150bb3eda36.jpeg" alt="Food prepared for a Lmaalem event" loading="lazy"><figcaption data-i18n="g6">From Our Kitchen</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+
+<section id="experience" class="band band-surface">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker" data-i18n="expKicker">The Lmaalem Experience</span>
+        <h2 data-i18n="expTitle">Three Pillars of Warmth</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="grid grid-cols-3">
+        <article class="card">
+          <div class="img-wrap"><img src="images/gemini/Gemini_Generated_Image_05091bead4ce8cc1.jpeg" alt="Chandeliers and Moroccan lanterns at Lmaalem" loading="lazy"></div>
+          <div class="card-body">
+            <span class="kicker" data-i18n="p1Kicker">Ambiance</span>
+            
+            <p data-i18n="p1Desc">Warm lanterns, handwoven carpets, tapestries and comfortable seating — a relaxed space made for long conversations.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="img-wrap"><img src="images/gemini/Gemini_Generated_Image_80effb56b44ad243.jpeg" alt="Tacos Lmaalem — house specialty" loading="lazy"></div>
+          <div class="card-body">
+            <span class="kicker" data-i18n="p2Kicker">Culinary Signature</span>
+            
+            <p data-i18n="p2Desc">Bastila poulet, Tanjia, Tacos Lmaalem, Frakh Lmaalem and morning petit déjeuner — generous Moroccan favourites.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="img-wrap"><img src="images/gemini/Gemini_Generated_Image_f6933cbf906f989e.jpeg" alt="Musicians playing clarinet and violin at Lmaalem" loading="lazy"></div>
+          <div class="card-body">
+            <span class="kicker" data-i18n="p3Kicker">Live Music</span>
+            
+            <p data-i18n="p3Desc">Live music, piano and Gnawa animations that turn an ordinary meal into a celebration.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+<section id="reserve" class="band">
+    <div class="container">
+      <div class="booking-panel">
+        <div class="booking-info">
+          <span class="kicker" data-i18n="resKicker">Reservations &amp; Gatherings</span>
+          <h2 data-i18n="resTitle">Step Inside Lmaalem</h2>
+          <p data-i18n="resLead">Whether you are joining us for a relaxed lunch, a family dinner, or the Sunday Gnawa show, we look forward to welcoming you in Errachidia.</p>
+          <div class="info-rows">
+            <div class="info-row"><strong data-i18n="r1Label">Gnawa Sunday</strong><span data-i18n="r1Val">16:00 – 19:00 (show &amp; food)</span></div>
+            <div class="info-row"><strong data-i18n="r2Label">Evening Animation</strong><span data-i18n="r2Val">17:00 – 19:00</span></div>
+            <div class="info-row"><strong data-i18n="r3Label">Delivery</strong><span data-i18n="stat3Lab">Available</span></div>
+            <div class="info-row"><strong data-i18n="r4Label">Contact &amp; Booking</strong><span><a href="tel:+212627090259" dir="ltr">+212 6 27 09 02 59</a> · <a href="https://wa.me/212627090259" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.instagram.com/caferestaurant_lmaalem/" target="_blank" rel="noopener">Instagram</a></span></div>
+            <div class="info-row"><strong data-i18n="r5Label">Location</strong><span><a href="https://www.google.com/maps/place/Caf%C3%A9+Restaurant+Lmaalem/@31.9368383,-4.4051693,676m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd984b000f38e7ad:0x69db785c6af092c1!8m2!3d31.9368383!4d-4.4051693!16s%2Fg%2F11zxqs4hjr?entry=ttu" target="_blank" rel="noopener" data-i18n="r5Val">National Road towards Erfoud, Errachidia 52000</a></span></div>
+          </div>
+        </div>
+        <form class="res-form" novalidate>
+          <div class="res-field"><label for="res-name" data-i18n="fName">Full Name</label><input type="text" id="res-name" name="name" placeholder="Your name" data-i18n-ph="phName" required aria-required="true"></div>
+          <div class="res-field"><label for="res-phone" data-i18n="fPhone">Phone</label><input type="tel" id="res-phone" name="phone" placeholder="+212 6xx xxx xxx" required aria-required="true"></div>
+          <div class="form-row">
+            <div class="res-field"><label for="res-date" data-i18n="fDate">Date</label>
+              <div class="field-wrap"><input type="date" id="res-date" name="date" required aria-required="true">
+                <svg class="field-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+              </div>
+            </div>
+            <div class="res-field"><label for="res-time" data-i18n="fTime">Time</label>
+              <div class="field-wrap"><input type="time" id="res-time" name="time" required aria-required="true">
+                <svg class="field-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="res-field"><label for="res-guests" data-i18n="fGuests">Guests</label>
+            <select id="res-guests" name="guests" required aria-required="true">
+              <option value="" data-i18n="opt0">Select party size</option>
+              <option value="1" data-i18n="opt1">1 guest</option><option value="2" data-i18n="opt2">2 guests</option><option value="3" data-i18n="opt3">3 guests</option>
+              <option value="4" data-i18n="opt4">4 guests</option><option value="5" data-i18n="opt5">5 guests</option><option value="6+" data-i18n="opt6">6+ guests</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-gold" data-i18n="fSubmit">Request Reservation</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="footer-brand">LMAALEM</a>
+        <p class="footer-text" data-i18n="footText">Café Restaurant Lmaalem Errachidia — Moroccan tradition, live music, piano and Gnawa evenings.</p>
+        <a href="https://www.instagram.com/caferestaurant_lmaalem/" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="footInsta">Follow on Instagram</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footNav">Navigation</h4>
+        <ul>
+          <li><a href="#home" data-i18n="navHome">Home</a></li>
+          <li><a href="menu.html" data-i18n="navMenu">Menu</a></li>
+          <li><a href="#story" data-i18n="navStory">Our Story</a></li>
+          <li><a href="#gallery" data-i18n="navGal">Gallery</a></li>
+          <li><a href="#experience" data-i18n="navExp">Music &amp; Gnawa</a></li>
+          <li><a href="#reserve" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footVisit">Visit &amp; Contact</h4>
+        <ul class="footer-contact">
+          <li data-i18n="footLoc">Errachidia, Morocco</li>
+          <li><a href="https://www.google.com/maps/place/Caf%C3%A9+Restaurant+Lmaalem/@31.9368383,-4.4051693,676m/data=!3m2!1e3!4b1!4m6!3m5!1s0xd984b000f38e7ad:0x69db785c6af092c1!8m2!3d31.9368383!4d-4.4051693!16s%2Fg%2F11zxqs4hjr?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" data-i18n="footMap">Google Maps</a></li>
+          <li><a href="tel:+212627090259" dir="ltr">+212 6 27 09 02 59</a> · <a href="https://wa.me/212627090259" target="_blank" rel="noopener" data-i18n="footWa">WhatsApp</a></li>
+          <li><a href="https://www.instagram.com/caferestaurant_lmaalem/" target="_blank" rel="noopener">@caferestaurant_lmaalem</a></li>
+          <li data-i18n="footGnawa">Gnawa Sunday · 16:00 – 19:00</li>
+          <li data-i18n="footDeliv">Delivery Available</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Café Restaurant Lmaalem. <span data-i18n="footRights">All rights reserved.</span></span>
+      <span data-i18n="footBottom">Errachidia · Moroccan Tradition Starts Here</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const I18N = {
+  en: {
+    docTitle: "Café Restaurant Lmaalem — Moroccan Tradition, Live Music & Gnawa in Errachidia",
+    skip: "Skip to main content", navAria: "Main navigation", menuOpen: "Open navigation menu", menuClose: "Close navigation menu",
+    langAria: "Change language", langSelect: "Select language",
+    navHome: "Home", navMenu: "Menu", navStory: "Our Story", navGal: "Gallery", navExp: "Music & Gnawa", navContact: "Contact", navBook: "Book a Table",
+    heroTitle1: "Café Restaurant", heroTitle2: "Lmaalem",
+    heroLead: "A warm Moroccan table in the heart of Errachidia — traditional flavours, live music, piano and Gnawa evenings, and the simple pleasure of good company.",
+    heroExplore: "Explore Menu",
+    tile1Kicker: "Live Music", tile1Title: "Gnawa Sundays", tile1Desc: "Every Sunday · 16:00 – 19:00",
+    tile2Kicker: "Moroccan Table", tile2Title: "Bastila & Classics", tile2Desc: "Bastila poulet & Moroccan classics",
+    tile3Kicker: "Ambiance", tile3Title: "Warm Moroccan Interiors", tile3Desc: "Lanterns, rugs & relaxed seating",
+    tile4Kicker: "Mornings", tile4Title: "Petit Déjeuner", tile4Desc: "A fresh Moroccan morning",
+    storyTitle: "Moroccan Tradition Starts Here",
+    storyP1: "Café Restaurant Lmaalem brings together the flavors of the Moroccan kitchen, the warmth of a neighbourhood café, and the rhythm of live music. Settle in for a meal with family, a coffee with friends, or an evening of Gnawa and piano.",
+    storyP2: "From our signature Tacos Lmaalem and Bastila poulet to slow-cooked Tanjia, petits déjeuners and fresh Jus Lmaalem, everything is prepared to be shared and enjoyed at an unhurried pace.",
+    stat1Val: "Gnawa", stat1Lab: "Sunday Live Show", stat2Val: "Live", stat2Lab: "Gnawa & Piano", stat3Val: "Delivery", stat3Lab: "Available",
+    expKicker: "The Lmaalem Experience", expTitle: "Three Pillars of Warmth",
+    p1Kicker: "Ambiance", p1Title: "The Moroccan Salon", p1Desc: "Warm lanterns, handwoven carpets, tapestries and comfortable seating — a relaxed space made for long conversations.",
+    p2Kicker: "Culinary Signature", p2Title: "From Our Kitchen", p2Desc: "Bastila poulet, Tanjia, Tacos Lmaalem, Frakh Lmaalem and morning petit déjeuner — generous Moroccan favourites.",
+    p3Kicker: "Live Music", p3Title: "Pianist & Gnawa Show", p3Desc: "Live music, piano and Gnawa animations that turn an ordinary meal into a celebration.",
+    menuKicker: "Culinary Highlights", menuTitle: "Signatures from Our Kitchen",
+    menuLead: "Moroccan classics and café favourites, prepared fresh and served with Lmaalem hospitality.",
+    d1Title: "Bastila Poulet", d1Desc: "Crisp, sweet-savory Moroccan pastilla baked to a golden finish.",
+    d2Title: "Tacos Lmaalem", d2Desc: "Our house specialty — a guest favourite from the Lmaalem kitchen.",
+    d3Title: "Tanjia Lmaalem", d3Desc: "Traditional slow-cooked Moroccan tanjia, rich with spices.",
+    d4Title: "Frakh Lmaalem", d4Desc: "Our signature chicken platter served with golden fries.",
+    d5Title: "Modfouna Lmaalem", d5Desc: "Warm, flaky baked pastry straight from our oven.",
+    d6Title: "Cheeseburger Lmaalem", d6Desc: "Grilled, melted and served hot — a café favourite.",
+    d7Title: "Petit Déjeuner", d7Desc: "A generous Moroccan breakfast to start the day.",
+    d8Title: "Jus Lmaalem", d8Desc: "Freshly prepared juice to accompany any meal.",
+    galTitle: "Moments from Our Table",
+    g1: "Gnawa Evenings", g2: "Live Music", g3: "Piano & Rhythm", g4: "The Dining Room", g5: "Tanjia", g6: "From Our Kitchen",
+    resKicker: "Reservations & Gatherings", resTitle: "Step Inside Lmaalem",
+    resLead: "Whether you are joining us for a relaxed lunch, a family dinner, or the Sunday Gnawa show, we look forward to welcoming you in Errachidia.",
+    r1Label: "Gnawa Sunday", r1Val: "16:00 – 19:00 (show & food)", r2Label: "Evening Animation", r2Val: "17:00 – 19:00",
+    r3Label: "Delivery", r4Label: "Contact & Booking", r5Label: "Location", r5Val: "National Road towards Erfoud, Errachidia 52000",
+    mapKicker: "Find Us", mapTitle: "Café Restaurant Lmaalem", mapAddr: "National Road towards Erfoud, Errachidia 52000", mapOpen: "Open in Google Maps",
+    fName: "Full Name", phName: "Your name", fPhone: "Phone", fDate: "Date", fTime: "Time", fGuests: "Guests",
+    opt0: "Select party size", opt1: "1 guest", opt2: "2 guests", opt3: "3 guests", opt4: "4 guests", opt5: "5 guests", opt6: "6+ guests",
+    fSubmit: "Request Reservation",
+    formSuccess: "Your reservation request is ready in WhatsApp — just tap send.",
+    waHead: "*Reservation request — Café Restaurant Lmaalem*", waName: "*Name:*", waPhone: "*Phone:*", waDate: "*Date:*", waTime: "*Time:*", waGuests: "*Guests:*",
+    footText: "Café Restaurant Lmaalem Errachidia — Moroccan tradition, live music, piano and Gnawa evenings.",
+    footInsta: "Follow on Instagram", footNav: "Navigation", footVisit: "Visit & Contact",
+    footLoc: "Errachidia, Morocco", footMap: "Google Maps", footWa: "WhatsApp", footGnawa: "Gnawa Sunday · 16:00 – 19:00", footDeliv: "Delivery Available",
+    footRights: "All rights reserved.", footBottom: "Errachidia · Moroccan Tradition Starts Here"
+  },
+  fr: {
+    docTitle: "Café Restaurant Lmaalem — Tradition Marocaine, Musique Live & Gnawa à Errachidia",
+    skip: "Aller au contenu principal", navAria: "Navigation principale", menuOpen: "Ouvrir le menu", menuClose: "Fermer le menu",
+    langAria: "Changer de langue", langSelect: "Choisir la langue",
+    navHome: "Accueil", navMenu: "Carte", navStory: "Notre Histoire", navGal: "Galerie", navExp: "Musique & Gnawa", navContact: "Contact", navBook: "Réserver",
+    heroTitle1: "Café Restaurant", heroTitle2: "Lmaalem",
+    heroLead: "Une table marocaine chaleureuse au cœur d'Errachidia — saveurs traditionnelles, musique live, piano et soirées Gnawa, et le plaisir simple de partager un bon moment.",
+    heroExplore: "Découvrir la Carte",
+    tile1Kicker: "Musique Live", tile1Title: "Dimanches Gnawa", tile1Desc: "Chaque dimanche · 16h00 – 19h00",
+    tile2Kicker: "Table Marocaine", tile2Title: "Bastila & Classiques", tile2Desc: "Bastila au poulet & classiques marocains",
+    tile3Kicker: "Ambiance", tile3Title: "Intérieurs Marocains Chaleureux", tile3Desc: "Lanternes, tapis et coins confortables",
+    tile4Kicker: "Matins", tile4Title: "Petit-Déjeuner", tile4Desc: "Un matin marocain gourmand",
+    storyTitle: "La Tradition Marocaine Commence Ici",
+    storyP1: "Café Restaurant Lmaalem réunit les saveurs de la cuisine marocaine, la chaleur d'un café de quartier et le rythme de la musique live. Installez-vous pour un repas en famille, un café entre amis ou une soirée Gnawa et piano.",
+    storyP2: "Des Tacos Lmaalem et Bastila poulet signature à la Tanjia mijotée, aux petits-déjeuners et au Jus Lmaalem frais, tout est préparé pour être partagé sans hâte.",
+    stat1Val: "Gnawa", stat1Lab: "Spectacle du Dimanche", stat2Val: "Live", stat2Lab: "Gnawa & Piano", stat3Val: "Livraison", stat3Lab: "Disponible",
+    expKicker: "L'Expérience Lmaalem", expTitle: "Trois Piliers de Chaleur",
+    p1Kicker: "Ambiance", p1Title: "Le Salon Marocain", p1Desc: "Lanternes chaleureuses, tapis tissés à la main, tapisseries et assises confortables — un espace fait pour les longues conversations.",
+    p2Kicker: "Signature Culinaire", p2Title: "De Notre Cuisine", p2Desc: "Bastila poulet, Tanjia, Tacos Lmaalem, Frakh Lmaalem et petit-déjeuner — les classiques généreux du Maroc.",
+    p3Kicker: "Musique Live", p3Title: "Pianiste & Spectacle Gnawa", p3Desc: "Musique live, piano et animations Gnawa qui transforment un simple repas en fête.",
+    menuKicker: "Highlights de la Carte", menuTitle: "Les Signatures de Notre Cuisine",
+    menuLead: "Classiques marocains et favoris du café, préparés frais et servis avec l'hospitalité Lmaalem.",
+    d1Title: "Bastila au Poulet", d1Desc: "Pastilla marocaine croustillante, sucrée-salée, dorée au four.",
+    d2Title: "Tacos Lmaalem", d2Desc: "Notre spécialité maison — le préféré de nos hôtes.",
+    d3Title: "Tanjia Lmaalem", d3Desc: "Tanjia marocaine cuite lentement, riche en épices.",
+    d4Title: "Frakh Lmaalem", d4Desc: "Notre plateau de poulet signature servi avec des frites dorées.",
+    d5Title: "Modfouna Lmaalem", d5Desc: "Pâte feuilletée chaude, sortie tout droit de notre four.",
+    d6Title: "Cheeseburger Lmaalem", d6Desc: "Grillé, fondant et servi chaud — un classique du café.",
+    d7Title: "Petit-Déjeuner", d7Desc: "Un petit-déjeuner marocain généreux pour bien commencer la journée.",
+    d8Title: "Jus Lmaalem", d8Desc: "Jus fraîchement préparé pour accompagner vos repas.",
+    galTitle: "Moments de Notre Table",
+    g1: "Soirées Gnawa", g2: "Musique Live", g3: "Piano & Rythmes", g4: "La Salle", g5: "Tanjia", g6: "De Notre Cuisine",
+    resKicker: "Réservations & Événements", resTitle: "Entrez chez Lmaalem",
+    resLead: "Que vous veniez pour un déjeuner détendu, un dîner en famille ou le spectacle Gnawa du dimanche, nous serons heureux de vous accueillir à Errachidia.",
+    r1Label: "Dimanche Gnawa", r1Val: "16h00 – 19h00 (spectacle & repas)", r2Label: "Animation en Soirée", r2Val: "17h00 – 19h00",
+    r3Label: "Livraison", r4Label: "Contact & Réservation", r5Label: "Localisation", r5Val: "Route Nationale direction Erfoud, Errachidia 52000",
+    mapKicker: "Nous Trouver", mapTitle: "Café Restaurant Lmaalem", mapAddr: "Route Nationale direction Erfoud, Errachidia 52000", mapOpen: "Ouvrir dans Google Maps",
+    fName: "Nom Complet", phName: "Votre nom", fPhone: "Téléphone", fDate: "Date", fTime: "Heure", fGuests: "Convives",
+    opt0: "Nombre de convives", opt1: "1 convive", opt2: "2 convives", opt3: "3 convives", opt4: "4 convives", opt5: "5 convives", opt6: "6+ convives",
+    fSubmit: "Demander une Réservation",
+    formSuccess: "Votre demande de réservation est prête dans WhatsApp — il ne reste qu'à envoyer.",
+    waHead: "*Demande de réservation — Café Restaurant Lmaalem*", waName: "*Nom :*", waPhone: "*Téléphone :*", waDate: "*Date :*", waTime: "*Heure :*", waGuests: "*Convives :*",
+    footText: "Café Restaurant Lmaalem Errachidia — tradition marocaine, musique live, piano et soirées Gnawa.",
+    footInsta: "Suivre sur Instagram", footNav: "Navigation", footVisit: "Visite & Contact",
+    footLoc: "Errachidia, Maroc", footMap: "Google Maps", footWa: "WhatsApp", footGnawa: "Dimanche Gnawa · 16h00 – 19h00", footDeliv: "Livraison Disponible",
+    footRights: "Tous droits réservés.", footBottom: "Errachidia · La Tradition Marocaine Commence Ici"
+  },
+  ar: {
+    docTitle: "مقهى مطعم المعلم — التقاليد المغربية والموسيقى الحية وكناوة بالرشيدية",
+    skip: "الانتقال إلى المحتوى الرئيسي", navAria: "التنقل الرئيسي", menuOpen: "فتح قائمة التنقل", menuClose: "إغلاق قائمة التنقل",
+    langAria: "تغيير اللغة", langSelect: "اختر اللغة",
+    navHome: "الرئيسية", navMenu: "القائمة", navStory: "قصتنا", navGal: "المعرض", navExp: "الموسيقى وكناوة", navContact: "اتصل بنا", navBook: "احجز طاولة",
+    heroTitle1: "مقهى مطعم", heroTitle2: "المعلم",
+    heroLead: "مائدة مغربية دافئة في قلب الرشيدية — نكهات تقليدية، موسيقى حية، بيانو وأمسيات كناوة، ومتعة اللقاء مع الأحبة.",
+    heroExplore: "اكتشف القائمة",
+    tile1Kicker: "موسيقى حية", tile1Title: "كناوة كل أحد", tile1Desc: "كل أحد · 16:00 – 19:00",
+    tile2Kicker: "المائدة المغربية", tile2Title: "البسطيلة والكلاسيكيات", tile2Desc: "بسطيلة الدجاج والكلاسيكيات المغربية",
+    tile3Kicker: "الأجواء", tile3Title: "ديكور مغربي دافئ", tile3Desc: "فوانيس، زرابي وأماكن مريحة",
+    tile4Kicker: "الصباحات", tile4Title: "فطور الصباح", tile4Desc: "صباح مغربي لذيذ",
+    storyTitle: "التقاليد المغربية تبدأ من هنا",
+    storyP1: "يجمع مقهى مطعم المعلم بين نكهات المطبخ المغربي، دفء المقهى القريب من القلب، وإيقاع الموسيقى الحية. اجلس لوجبة مع العائلة، أو قهوة مع الأصدقاء، أو أمسية كناوة وبيانو.",
+    storyP2: "من تاكوس المعلم وبسطيلة الدجاج إلى طنجية المعلم وفطور الصباح وعصير المعلم الطازج، كل شيء يُحضّر ليُشارك ويُستمتع به على مهل.",
+    stat1Val: "كناوة", stat1Lab: "عرض الأحد الحي", stat2Val: "موسيقى حية", stat2Lab: "كناوة وبيانو", stat3Val: "التوصيل", stat3Lab: "متوفر",
+    expKicker: "تجربة المعلم", expTitle: "ثلاث ركائز للدفء",
+    p1Kicker: "الأجواء", p1Title: "الصالون المغربي", p1Desc: "فوانيس دافئة، زرابي منسوجة يدوياً، نقوش وأماكن مريحة — فضاء هادئ للأحاديث الطويلة.",
+    p2Kicker: "توقيع المطبخ", p2Title: "من مطبخنا", p2Desc: "بسطيلة الدجاج، طنجية المعلم، تاكوس المعلم، فراخ المعلم وفطور الصباح — أطباق مغربية سخية.",
+    p3Kicker: "موسيقى حية", p3Title: "البيانو وعرض كناوة", p3Desc: "موسيقى حية، بيانو وعروض كناوة تحوّل الوجبة العادية إلى احتفال.",
+    menuKicker: "أطباق مميزة", menuTitle: "تخصصات مطبخنا",
+    menuLead: "كلاسيكيات مغربية ومفضلات المقهى، تُحضّر طازجة وتُقدّم بكرم ضيافة المعلم.",
+    d1Title: "بسطيلة الدجاج", d1Desc: "بسطيلة مغربية مقرمشة، حلوة ومالحة، مخبوزة حتى تصبح ذهبية.",
+    d2Title: "تاكوس المعلم", d2Desc: "تخصصنا المميز — من أطباق الزبائن المفضلة في مطبخ المعلم.",
+    d3Title: "طنجية المعلم", d3Desc: "طنجية مغربية تقليدية مطبوخة على مهل، غنية بالتوابل.",
+    d4Title: "فراخ المعلم", d4Desc: "طبق الدجاج المميز مع البطاطس الذهبية المقرمشة.",
+    d5Title: "مدفونة المعلم", d5Desc: "معجنات ساخنة ومورقة طازجة من فرننا.",
+    d6Title: "تشيز برغر المعلم", d6Desc: "مشوي، ذائب وساخن — من مفضلات المقهى.",
+    d7Title: "فطور الصباح", d7Desc: "فطور مغربي شهي لبداية يوم جميل.",
+    d8Title: "عصير المعلم", d8Desc: "عصير طازج يرافق جميع أطباقنا.",
+    galTitle: "لحظات من مائدتنا",
+    g1: "أمسيات كناوة", g2: "موسيقى حية", g3: "البيانو والإيقاع", g4: "قاعة المطعم", g5: "طنجية", g6: "من مطبخنا",
+    resKicker: "الحجوزات والمناسبات", resTitle: "أهلاً بكم في المعلم",
+    resLead: "سواء كنتم تنضمون إلينا لغداء هادئ، أو عشاء عائلي، أو عرض كناوة يوم الأحد، نتشرف باستقبالكم بالرشيدية.",
+    r1Label: "كناوة كل أحد", r1Val: "16:00 – 19:00 (عرض وأكل)", r2Label: "أنيميشن مسائي", r2Val: "17:00 – 19:00",
+    r3Label: "التوصيل", r4Label: "التواصل والحجز", r5Label: "الموقع", r5Val: "الطريق الوطنية اتجاه ارفود، الرشيدية 52000",
+    mapKicker: "أين نجدنا", mapTitle: "مقهى مطعم المعلم", mapAddr: "الطريق الوطنية اتجاه ارفود، الرشيدية 52000", mapOpen: "افتح في خرائط Google",
+    fName: "الاسم الكامل", phName: "اسمك", fPhone: "الهاتف", fDate: "التاريخ", fTime: "الوقت", fGuests: "عدد الأشخاص",
+    opt0: "اختر عدد الأشخاص", opt1: "شخص واحد", opt2: "شخصان", opt3: "3 أشخاص", opt4: "4 أشخاص", opt5: "5 أشخاص", opt6: "6 أشخاص أو أكثر",
+    fSubmit: "طلب حجز",
+    formSuccess: "طلب الحجز جاهز في واتساب — اضغط على إرسال.",
+    waHead: "*طلب حجز — مقهى مطعم المعلم*", waName: "*الاسم:*", waPhone: "*الهاتف:*", waDate: "*التاريخ:*", waTime: "*الوقت:*", waGuests: "*عدد الأشخاص:*",
+    footText: "مقهى مطعم المعلم بالرشيدية — التقاليد المغربية، موسيقى حية، بيانو وأمسيات كناوة.",
+    footInsta: "تابعونا على إنستغرام", footNav: "التنقل", footVisit: "الزيارة والتواصل",
+    footLoc: "الرشيدية، المغرب", footMap: "خرائط Google", footWa: "واتساب", footGnawa: "كناوة كل أحد · 16:00 – 19:00", footDeliv: "التوصيل متوفر",
+    footRights: "جميع الحقوق محفوظة.", footBottom: "الرشيدية · التقاليد المغربية تبدأ من هنا"
+  }
+};
+
+const LANG_LABEL = { en: "EN", fr: "FR", ar: "AR" };
+let currentLang = localStorage.getItem("lmaalem-lang") || "en";
+if (!I18N[currentLang]) currentLang = "en";
+
+const langToggle = document.getElementById("langToggle");
+const langMenu = document.getElementById("langMenu");
+const langLabel = document.getElementById("langLabel");
+const navToggle = document.getElementById("navToggle");
+const navLinks = document.getElementById("navMenu");
+
+function applyLanguage(lang) {
+  currentLang = lang;
+  const dict = I18N[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.title = dict.docTitle;
+  langLabel.textContent = LANG_LABEL[lang];
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.getAttribute("data-i18n");
+    if (dict[key] !== undefined) el.textContent = dict[key];
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el => {
+    const key = el.getAttribute("data-i18n-ph");
+    if (dict[key] !== undefined) el.setAttribute("placeholder", dict[key]);
+  });
+  document.querySelectorAll("[data-i18n-aria]").forEach(el => {
+    const key = el.getAttribute("data-i18n-aria");
+    if (dict[key] !== undefined) el.setAttribute("aria-label", dict[key]);
+  });
+  langMenu.querySelectorAll("[data-lang]").forEach(btn => {
+    btn.setAttribute("aria-selected", btn.getAttribute("data-lang") === lang);
+  });
+  const status = document.querySelector(".form-status");
+  if (status && status.textContent) status.textContent = dict.formSuccess;
+  localStorage.setItem("lmaalem-lang", lang);
+  langMenu.classList.remove("open");
+  langToggle.setAttribute("aria-expanded", "false");
+  if (typeof window.renderMenu === "function") window.renderMenu(lang);
+}
+
+langToggle.addEventListener("click", () => {
+  const open = langMenu.classList.toggle("open");
+  langToggle.setAttribute("aria-expanded", open);
+});
+langMenu.querySelectorAll("[data-lang]").forEach(btn => {
+  btn.addEventListener("click", () => applyLanguage(btn.getAttribute("data-lang")));
+});
+document.addEventListener("click", (e) => {
+  if (!e.target.closest(".lang-switch")) {
+    langMenu.classList.remove("open");
+    langToggle.setAttribute("aria-expanded", "false");
+  }
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    langMenu.classList.remove("open");
+    langToggle.setAttribute("aria-expanded", "false");
+  }
+});
+
+navToggle.addEventListener("click", () => {
+  const open = navLinks.classList.toggle("open");
+  navToggle.setAttribute("aria-expanded", open);
+  navToggle.setAttribute("aria-label", I18N[currentLang][open ? "menuClose" : "menuOpen"]);
+});
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    navToggle.setAttribute("aria-expanded", "false");
+    navToggle.setAttribute("aria-label", I18N[currentLang].menuOpen);
+  });
+});
+
+const WHATSAPP_NUMBER = "212627090259";
+const form = document.querySelector(".res-form");
+if (form) {
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const d = I18N[currentLang];
+    const name = form.querySelector("#res-name").value.trim();
+    const phone = form.querySelector("#res-phone").value.trim();
+    const date = form.querySelector("#res-date").value;
+    const time = form.querySelector("#res-time").value;
+    const guests = form.querySelector("#res-guests").value;
+    const statusEl = form.querySelector(".form-status");
+    const message = [
+      d.waHead,
+      "",
+      `${d.waName} ${name}`,
+      `${d.waPhone} ${phone}`,
+      `${d.waDate} ${date}`,
+      `${d.waTime} ${time}`,
+      `${d.waGuests} ${guests}`
+    ].join("\n");
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    window.open(url, "_blank", "noopener");
+    statusEl.textContent = d.formSuccess;
+    form.reset();
+  });
+}
+
+applyLanguage(currentLang);
+
+</script>
+<script>
+/* Menu showcase — one representative photo per category, trilingual items & prices beside it */
+const G = 'images/gemini/';
+const PH = {
+  bastila:   G + 'Gemini_Generated_Image_e9ae6a7619d91da7.jpeg',
+  tacos:     G + 'Gemini_Generated_Image_e083b08b4ce43627.jpeg',
+  tanjia1:   G + 'Gemini_Generated_Image_a8aa6d923fbf8083.jpeg',
+  frakh:     G + 'Gemini_Generated_Image_759f7ed81ec8f6fe.jpeg',
+  pastry:    G + 'Gemini_Generated_Image_44a8acd7e0055719.jpeg',
+  burger:    G + 'Gemini_Generated_Image_80c51b86229397d2.jpeg',
+  breakfast: G + 'Gemini_Generated_Image_a4276cdd656d4f0b.jpeg',
+  juice:     G + 'Gemini_Generated_Image_190314cd855e8e3e.jpeg',
+  coldDrinks: G + 'Gemini_Generated_Image_cold-drinks.jpeg',
+  hotDrinks:  G + 'Gemini_Generated_Image_hot-drinks.jpg',
+  naturalJuices: G + 'Gemini_Generated_Image_natural-juices.jpg',
+  pastiscio:  G + 'Gemini_Generated_Image_pastiscio.jpg',
+  pasta:      G + 'pasta.jpg',
+  burgers:    G + 'burgers.jpg',
+  paninis:    G + 'paninis.jpg',
+  salads:     G + '3-salads.jpg',
+  sandwiches: G + '4-sandwiches.jpg',
+  spread:    G + 'Gemini_Generated_Image_0b3828a693a62087.jpeg',
+  tanjia2:   G + 'Gemini_Generated_Image_5cd467b42ada3cdd.jpeg',
+  tacos2:    G + 'Gemini_Generated_Image_e542ef0bead9b7a3.jpeg'
+};
+
+/* [ [fr, en, ar] name, [fr, en, ar] description, price from the menu poster ] */
+const dish = (name, desc, price) => ({ name, desc, price: price || '' });
+
+const MENU_CATEGORIES = [
+  {
+    img: PH.tanjia2,
+    label: ['Spécialités Marocaines', 'Moroccan Specialties', 'التخصصات المغربية'],
+    blurb: [
+      'Tajines, tanjia, poulet à la crème et rfissa — les classiques de notre cuisine marocaine.',
+      'Tagines, tanjia, creamy chicken and rfissa — the classics of our Moroccan kitchen.',
+      'الطواجن، الطنجية، الدجاج بالكريمة والرفيسة — كلاسيكيات مطبخنا المغربي.'
+    ],
+    dishes: [
+      dish(['Tajine poulet', 'Chicken Tagine', 'طاجين الدجاج'], ['Poulet mijoté aux légumes et épices douces.', 'Chicken simmered with vegetables and warm spices.', 'دجاج مطبوخ على مهل مع الخضار والتوابل المغربية.'], '50 DH'),
+      dish(['Tajine bœuf', 'Beef Tagine', 'طاجين اللحم البقري'], ['Bœuf tendre aux légumes et épices.', 'Tender beef with vegetables and spices.', 'لحم بقري طري مع الخضار والتوابل.'], '50 DH'),
+      dish(['Tajine végétarien', 'Vegetarian Tagine', 'طاجين الخضار'], ['Légumes de saison aux épices douces.', 'Seasonal vegetables with warm spices.', 'خضار الموسم بالتوابل المغربية.'], '40 DH'),
+      dish(['Tajine viande aux légumes', 'Meat & Vegetables Tagine', 'طاجين اللحم والخضار'], ['Viande et légumes cuits ensemble.', 'Meat and vegetables cooked together.', 'اللحم والخضار مطبوخان معاً.'], '60 DH'),
+      dish(['Tanjia marrakchia', 'Marrakech-style Tanjia', 'طنجية مراكشية'], ['Tanjia traditionnelle cuite lentement.', 'Traditional slow-cooked tanjia.', 'طنجية تقليدية مطبوخة على مهل.'], '50 DH'),
+      dish(['Poulet à la crème & champignons', 'Chicken with Cream & Mushrooms', 'دجاج بالكريمة والفطر'], ['Poulet crémeux aux champignons.', 'Creamy chicken with mushrooms.', 'دجاج بالكريمة والفطر.'], '50 DH'),
+      dish(['Rfissa au poulet', 'Chicken Rfissa', 'رفيسة بالدجاج'], ['Rfissa traditionnelle au poulet.', 'Traditional Moroccan chicken rfissa.', 'رفيسة مغربية تقليدية بالدجاج.'], '50 DH')
+    ]
+  },
+  {
+    img: PH.tanjia1,
+    label: ['Couscous', 'Couscous', 'الكسكس'],
+    blurb: [
+      'Couscous traditionnel servi avec poulet, bœuf ou légumes de saison.',
+      'Traditional couscous served with chicken, beef or seasonal vegetables.',
+      'كسكس تقليدي يُقدّم بالدجاج أو اللحم البقري أو خضار الموسم.'
+    ],
+    dishes: [
+      dish(['Couscous poulet', 'Chicken Couscous', 'كسكس الدجاج'], ['Couscous avec poulet et légumes.', 'Couscous with chicken and vegetables.', 'كسكس بالدجاج والخضار.'], '50 DH'),
+      dish(['Couscous bœuf', 'Beef Couscous', 'كسكس اللحم البقري'], ['Couscous avec bœuf et légumes.', 'Couscous with beef and vegetables.', 'كسكس باللحم البقري والخضار.'], '50 DH'),
+      dish(['Couscous végétarien', 'Vegetarian Couscous', 'كسكس الخضار'], ['Couscous aux légumes de saison.', 'Couscous with seasonal vegetables.', 'كسكس بخضار الموسم.'], '40 DH')
+    ]
+  },
+  {
+    img: PH.spread,
+    label: ['Soupes', 'Soups', 'الشوربات'],
+    blurb: [
+      'Soupes chaudes et réconfortantes pour commencer le repas.',
+      'Warm, comforting soups to start your meal.',
+      'شوربات دافئة ومريحة لبداية الوجبة.'
+    ],
+    dishes: [
+      dish(['Soupe de légumes', 'Vegetable Soup', 'شوربة الخضار'], ['Soupe chaude aux légumes frais.', 'Warm soup made with fresh vegetables.', 'شوربة دافئة بالخضار الطازجة.'], '15 DH'),
+      dish(['Harira', 'Moroccan Harira', 'الحريرة'], ['Soupe marocaine traditionnelle aux légumineuses.', 'Traditional Moroccan legume soup.', 'الحريرة المغربية التقليدية بالبقول.'], '15 DH')
+    ]
+  },
+  {
+    img: PH.frakh,
+    label: ['Grillades', 'Grilled Meats', 'المشويات'],
+    blurb: [
+      'Brochettes grillées à la flamme et servies bien chaudes.',
+      'Flame-grilled skewers, served hot.',
+      'أسياخ مشوية على النار ومقدّمة ساخنة.'
+    ],
+    dishes: [
+      dish(['Brochette poulet', 'Chicken Skewer', 'أسياخ الدجاج'], ['Brochette de poulet grillée.', 'Flame-grilled chicken skewer.', 'أسياخ دجاج مشوية.'], '35 DH'),
+      dish(['Brochette bœuf', 'Beef Skewer', 'أسياخ اللحم البقري'], ['Brochette de bœuf grillée.', 'Flame-grilled beef skewer.', 'أسياخ لحم بقري مشوية.'], '35 DH'),
+      dish(['Brochette mixte', 'Mixed Skewer', 'أسياخ مشكلة'], ['Assortiment de brochettes grillées.', 'Assortment of grilled skewers.', 'تشكيلة من الأسياخ المشوية.'], '40 DH')
+    ]
+  },
+  {
+    img: PH.tacos2,
+    label: ['Tacos', 'Tacos', 'تاكوس'],
+    blurb: [
+      'Tacos grillés aux variantes poulet, kefta, saucisse et mixte.',
+      'Grilled tacos with chicken, kefta, sausage and mixed variations.',
+      'تاكوس مشوية بأنواعها: دجاج، كفتة، نقانق ومشكل.'
+    ],
+    dishes: [
+      dish(['Tacos poulet', 'Chicken Tacos', 'تاكوس الدجاج'], ['Tacos garni de poulet grillé.', 'Tacos filled with grilled chicken.', 'تاكوس محشو بالدجاج المشوي.'], '30 DH'),
+      dish(['Tacos kefta', 'Kefta Tacos', 'تاكوس الكفتة'], ['Tacos garni de kefta épicée.', 'Tacos filled with seasoned kefta.', 'تاكوس محشو بالكفتة المتبلة.'], '30 DH'),
+      dish(['Tacos saucisse', 'Sausage Tacos', 'تاكوس النقانق'], ['Tacos garni de saucisse grillée.', 'Tacos filled with grilled sausage.', 'تاكوس محشو بالنقانق المشوية.'], '30 DH'),
+      dish(['Tacos mixte', 'Mixed Tacos', 'تاكوس مشكل'], ['Assortiment de viandes grillées.', 'Mixed grilled meats.', 'تشكيلة من اللحوم المشوية.'], '35 DH')
+    ]
+  },
+  {
+    img: PH.sandwiches,
+    label: ['Sandwichs', 'Sandwiches', 'الساندويتشات'],
+    blurb: [
+      'Sandwichs chauds au poulet, kefta, saucisse, thon ou mixte.',
+      'Warm sandwiches with chicken, kefta, sausage, tuna or mixed meats.',
+      'ساندويتشات ساخنة بالدجاج، الكفتة، النقانق، التونة أو مشكلة.'
+    ],
+    dishes: [
+      dish(['Sandwich poulet', 'Chicken Sandwich', 'ساندويتش الدجاج'], ['Sandwich au poulet grillé.', 'Sandwich with grilled chicken.', 'ساندويتش بالدجاج المشوي.'], '15 DH'),
+      dish(['Sandwich kefta', 'Kefta Sandwich', 'ساندويتش الكفتة'], ['Sandwich à la kefta.', 'Sandwich with seasoned kefta.', 'ساندويتش بالكفتة.'], '15 DH'),
+      dish(['Sandwich saucisse', 'Sausage Sandwich', 'ساندويتش النقانق'], ['Sandwich à la saucisse grillée.', 'Sandwich with grilled sausage.', 'ساندويتش بالنقانق المشوية.'], '15 DH'),
+      dish(['Sandwich thon', 'Tuna Sandwich', 'ساندويتش التونة'], ['Sandwich au thon.', 'Sandwich with tuna.', 'ساندويتش بالتونة.'], '15 DH'),
+      dish(['Sandwich mixte', 'Mixed Sandwich', 'ساندويتش مشكل'], ['Sandwich aux viandes assorties.', 'Sandwich with mixed meats.', 'ساندويتش بلحوم مشكلة.'], '20 DH')
+    ]
+  },
+  {
+    img: PH.salads,
+    label: ['Salades', 'Salads', 'السلطات'],
+    blurb: [
+      'Salades fraîches préparées à la commande.',
+      'Fresh salads prepared to order.',
+      'سلطات طازجة تُحضّر عند الطلب.'
+    ],
+    dishes: [
+      dish(['Salade marocaine', 'Moroccan Salad', 'السلطة المغربية'], ['Légumes frais et herbes de saison.', 'Fresh vegetables and seasonal herbs.', 'خضار طازجة وأعشاب الموسم.'], '15 DH'),
+      dish(['Salade mixte', 'Mixed Salad', 'سلطة مشكلة'], ['Assortiment de salades fraîches.', 'Assortment of fresh greens.', 'تشكيلة من الخضار الطازجة.'], '20 DH'),
+      dish(['Salade niçoise', 'Niçoise Salad', 'سلطة نيسواز'], ['Salade composée aux légumes.', 'Classic composed vegetable salad.', 'سلطة مركّبة من الخضار.'], '25 DH')
+    ]
+  },
+  {
+    img: PH.paninis,
+    label: ['Paninis', 'Paninis', 'البانيني'],
+    blurb: [
+      'Paninis grillés et servis bien chauds, au poulet, kefta, saucisse ou mixte.',
+      'Grilled paninis served hot, with chicken, kefta, sausage or mixed meats.',
+      'بانيني مشوية ساخنة بالدجاج، الكفتة، النقانق أو لحوم مشكلة.'
+    ],
+    dishes: [
+      dish(['Panini poulet', 'Chicken Panini', 'بانيني الدجاج'], ['Panini grillé au poulet.', 'Grilled chicken panini.', 'بانيني مشوي بالدجاج.'], '20 DH'),
+      dish(['Panini kefta', 'Kefta Panini', 'بانيني الكفتة'], ['Panini grillé à la kefta.', 'Grilled kefta panini.', 'بانيني مشوي بالكفتة.'], '20 DH'),
+      dish(['Panini saucisse', 'Sausage Panini', 'بانيني النقانق'], ['Panini grillé à la saucisse.', 'Grilled sausage panini.', 'بانيني مشوي بالنقانق.'], '20 DH'),
+      dish(['Panini mixte', 'Mixed Panini', 'بانيني مشكل'], ['Panini grillé aux viandes assorties.', 'Grilled mixed-meat panini.', 'بانيني مشوي بلحوم مشكلة.'], '25 DH')
+    ]
+  },
+  {
+    img: PH.burgers,
+    label: ['Burgers', 'Burgers', 'البرغر'],
+    blurb: [
+      'Hamburger et Cheeseburger grillés et servis chauds.',
+      'Hamburger and cheeseburger, grilled and served hot.',
+      'هامبرغر وتشيز برغر مشويين ومقدّمين ساخنين.'
+    ],
+    dishes: [
+      dish(['Hamburger', 'Hamburger', 'هامبرغر'], ['Pain moelleux et steak grillé.', 'Soft bun with a grilled beef patty.', 'خبز طري مع لحم بقري مشوي.'], '30 DH'),
+      dish(['Cheeseburger', 'Cheeseburger', 'تشيز برغر'], ['Steak grillé et fromage fondant.', 'Grilled patty with melted cheese.', 'لحم مشوي مع جبن ذائب.'], '35 DH')
+    ]
+  },
+  {
+    img: PH.pasta,
+    label: ['Pâtes', 'Pasta', 'الباستا'],
+    blurb: [
+      'Spaghetti et penne, à la bolognaise ou aux légumes.',
+      'Spaghetti and penne, bolognese or with vegetables.',
+      'سباغيتي وبيني بالبولونيز أو بالخضار.'
+    ],
+    dishes: [
+      dish(['Spaghetti bolognaise', 'Spaghetti Bolognese', 'سباغيتي بولونيز'], ['Spaghetti à la sauce bolognaise.', 'Spaghetti with bolognese sauce.', 'سباغيتي مع صلصة بولونيز.'], '35 DH'),
+      dish(['Penne bolognaise', 'Penne Bolognese', 'بيني بولونيز'], ['Penne à la sauce bolognaise.', 'Penne with bolognese sauce.', 'بيني مع صلصة بولونيز.'], '35 DH'),
+      dish(['Spaghetti aux légumes', 'Spaghetti with Vegetables', 'سباغيتي بالخضار'], ['Spaghetti sautés aux légumes.', 'Spaghetti tossed with vegetables.', 'سباغيتي مع الخضار.'], '30 DH'),
+      dish(['Penne aux légumes', 'Penne with Vegetables', 'بيني بالخضار'], ['Penne sautés aux légumes.', 'Penne tossed with vegetables.', 'بيني مع الخضار.'], '30 DH')
+    ]
+  },
+  {
+    img: PH.pastiscio,
+    label: ['Pastiscio', 'Pastiscio', 'الباستيسيو'],
+    blurb: [
+      'Pâtes gratinées au four, au poulet, à la kefta ou mixtes.',
+      'Oven-baked pasta with chicken, kefta or mixed meats.',
+      'باستا مخبوزة في الفرن بالدجاج أو الكفتة أو لحوم مشكلة.'
+    ],
+    dishes: [
+      dish(['Pastiscio poulet', 'Chicken Pastiscio', 'باستيسيو الدجاج'], ['Pâtes gratinées au poulet.', 'Oven-baked pasta with chicken.', 'باستا مخبوزة بالدجاج.'], '20 DH'),
+      dish(['Pastiscio kefta', 'Kefta Pastiscio', 'باستيسيو الكفتة'], ['Pâtes gratinées à la kefta.', 'Oven-baked pasta with kefta.', 'باستا مخبوزة بالكفتة.'], '20 DH'),
+      dish(['Pastiscio mixte', 'Mixed Pastiscio', 'باستيسيو مشكل'], ['Pâtes gratinées aux viandes assorties.', 'Oven-baked pasta with mixed meats.', 'باستا مخبوزة بلحوم مشكلة.'], '25 DH')
+    ]
+  },
+  {
+    img: PH.naturalJuices,
+    label: ['Jus Naturels', 'Natural Juices', 'العصائر الطبيعية'],
+    blurb: [
+      'Jus de fruits fraîchement pressés, préparés à la commande.',
+      'Freshly pressed fruit juices, prepared to order.',
+      'عصائر فواكه طازجة تُحضّر عند الطلب.'
+    ],
+    dishes: [
+      dish(['Jus ananas', 'Pineapple Juice', 'عصير الأناناس'], ['Ananas frais pressé.', 'Fresh pineapple juice.', 'عصير أناناس طازج.'], '18 DH'),
+      dish(['Jus mangue', 'Mango Juice', 'عصير المانجو'], ['Mangue fraîche pressée.', 'Fresh mango juice.', 'عصير مانجو طازج.'], '18 DH'),
+      dish(['Jus avocat', 'Avocado Juice', 'عصير الأفوكادو'], ['Avocat frais mixé.', 'Fresh blended avocado.', 'عصير أفوكادو طازج.'], '18 DH'),
+      dish(['Jus banane', 'Banana Juice', 'عصير الموز'], ['Banane fraîche mixée.', 'Fresh blended banana.', 'عصير موز طازج.'], '15 DH'),
+      dish(['Jus pomme', 'Apple Juice', 'عصير التفاح'], ['Pomme fraîche pressée.', 'Fresh apple juice.', 'عصير تفاح طازج.'], '15 DH'),
+      dish(['Jus orange', 'Orange Juice', 'عصير البرتقال'], ['Orange fraîche pressée.', 'Fresh orange juice.', 'عصير برتقال طازج.'], '15 DH'),
+      dish(['Panaché (jus + lait)', 'Juice with Milk', 'باناشيه (عصير وحليب)'], ['Mélange de jus frais et de lait.', 'Fresh juice blended with milk.', 'مزيج من العصير الطازج والحليب.'], '20 DH')
+    ]
+  },
+  {
+    img: PH.hotDrinks,
+    label: ['Boissons Chaudes', 'Hot Drinks', 'المشروبات الساخنة'],
+    blurb: [
+      'Café et thé à la menthe, servis chauds tout au long de la journée.',
+      'Coffee and Moroccan mint tea, served hot all day.',
+      'القهوة والشاي بالنعناع، يُقدّمان ساخنين طوال اليوم.'
+    ],
+    dishes: [
+      dish(['Café', 'Coffee', 'القهوة'], ['Café chaud au comptoir ou à table.', 'Hot coffee, at the bar or table.', 'قهوة ساخنة على البار أو الطاولة.']),
+      dish(['Thé à la menthe', 'Moroccan Mint Tea', 'شاي بالنعناع'], ['Thé vert traditionnel à la menthe fraîche.', 'Traditional green tea with fresh mint.', 'شاي أخضر تقليدي بالنعناع الطازج.'])
+    ]
+  },
+  {
+    img: PH.coldDrinks,
+    label: ['Boissons Froides & Eaux', 'Cold Drinks & Water', 'المشروبات الباردة والمياه'],
+    blurb: [
+      'Soda, eau minérale et Oulmes en petit et grand format.',
+      'Soda, bottled mineral water and Oulmes, small and large.',
+      'مشروب غازي، ماء معدني وأولميس بالحجم الصغير والكبير.'
+    ],
+    dishes: [
+      dish(['Soda', 'Soft Drink', 'مشروب غازي'], ['Boisson fraîche gazeuse.', 'Chilled soft drink.', 'مشروب بارد غازي.'], '10 DH'),
+      dish(['Eau petit', 'Small Water', 'ماء صغير'], ['Bouteille de petit format.', 'Small bottle.', 'قارورة صغيرة.'], '5 DH'),
+      dish(['Eau grand', 'Large Water', 'ماء كبير'], ['Bouteille de grand format.', 'Large bottle.', 'قارورة كبيرة.'], '10 DH'),
+      dish(['Oulmes petit', 'Small Oulmes', 'أولميس صغير'], ['Oulmes en petit format.', 'Small Oulmes mineral water.', 'أولميس بالحجم الصغير.']),
+      dish(['Oulmes grand', 'Large Oulmes', 'أولميس كبير'], ['Oulmes en grand format.', 'Large Oulmes mineral water.', 'أولميس بالحجم الكبير.'], '13 DH')
+    ]
+  }
+];
+
+function menuText(triple, lang) { return triple[lang === 'ar' ? 2 : lang === 'fr' ? 0 : 1] || triple[1]; }
+
+const MENU_EYEBROW = ['La carte', 'The Menu', 'القائمة'];
+const MENU_COUNT = [n => `${n} plats`, n => `${n} items`, n => `${n} أصناف`];
+
+window.renderMenu = function (lang) {
+  const showcase = document.getElementById('menuShowcase');
+  if (!showcase) return;
+  const ti = lang === 'ar' ? 2 : lang === 'fr' ? 0 : 1;
+
+  showcase.innerHTML = MENU_CATEGORIES.map((cat, i) => {
+    const title = menuText(cat.label, lang);
+    const rows = cat.dishes.map(d =>
+      `<li class="menu-row">` +
+        `<span class="menu-row__name">${menuText(d.name, lang)}</span>` +
+        (d.price
+          ? `<span class="menu-row__dots" aria-hidden="true"></span><span class="menu-row__price">${d.price}</span>`
+          : '') +
+        `<p class="menu-row__desc">${menuText(d.desc, lang)}</p>` +
+      `</li>`
+    ).join('');
+    return `<article class="menu-block${i % 2 ? ' menu-block--reverse' : ''}">` +
+      `<figure class="menu-block__media"><div class="media-frame">` +
+        `<img src="${cat.img}" alt="${title}" loading="lazy">` +
+      `</div></figure>` +
+      `<div class="menu-block__content">` +
+        `<span class="menu-block__eyebrow">${MENU_EYEBROW[ti]}</span>` +
+        `<header class="menu-group__head"><h4>${title}</h4><span>${MENU_COUNT[ti](cat.dishes.length)}</span></header>` +
+        `<p class="menu-block__blurb">${menuText(cat.blurb, lang)}</p>` +
+        `<ul class="menu-list__items">${rows}</ul>` +
+      `</div>` +
+    `</article>`;
+  }).join('');
+};
+
+window.renderMenu(currentLang);
+
+</script>
+</body>
+</html>
+
+
+
