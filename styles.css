@@ -16,7 +16,7 @@
     --space-12: 3rem; --space-16: 4rem; --space-20: 5rem; --space-24: 6rem;
   }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; font-family: var(--font-body); font-size: 16px; line-height: 1.65; color: var(--cream); background: var(--brown); -webkit-font-smoothing: antialiased; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; font-family: var(--font-body); font-size: 16px; line-height: 1.65; color: var(--cream); background: var(--brown); -webkit-font-smoothing: antialiased; }
   body { min-height: 100vh; background: var(--brown); }
   h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; line-height: 1.15; color: var(--cream); }
   a { color: var(--accent); text-decoration: none; }
